@@ -51,7 +51,7 @@ the pinned `v0.16.1`, and a real `cue export` of a computed field (`y: x*2` →
 - `charly.yml` — the `cue:` candy entity (the `CUE_VERSION` var, the
   `download:`/extract `plan:`, and the `check:` assertions) and the embedded
   `cue-skill:` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
